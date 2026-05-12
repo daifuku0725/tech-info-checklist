@@ -1,0 +1,17 @@
+.DS_Store
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 生成物（任意。一時的なら入れる）
+tmp/

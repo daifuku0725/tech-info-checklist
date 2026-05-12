@@ -28,7 +28,7 @@ tools: ["readfile", "code_search", "run_in_terminal", "edit_file"]
 - カテゴリ（共通項目／アクセス権／物理的対策 等）ごとに分類
 
 ### 3. 評価レポートの生成
-以下の構成で `output/checklist_review.md` を生成してください。
+以下の構成で `docs/diff-reports/checklist_review.md` を生成してください。
 
 ```markdown
 # 自己チェックリスト評価レポート
